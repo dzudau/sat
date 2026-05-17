@@ -1,0 +1,16 @@
+{
+    "Казахстан": {
+        "hello": "Сәлем Әлем",
+        "flag": "flags/kz.png"
+    },
+
+    "США": {
+        "hello": "Hello World",
+        "flag": "flags/usa.png"
+    },
+
+    "Россия": {
+        "hello": "Привет Мир",
+        "flag": "flags/ru.png"
+    }
+}
